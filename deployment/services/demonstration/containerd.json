@@ -44,6 +44,6 @@
 
         "fallback": "index.html",
         "assetRoot": "./social/app",
-        "assets": ["index.html", "appicon32.png", "assets/**/*", "registerSW.js", "sw.js", "workbox-*.js", "manifest.webmanifest"]
+        "assets": ["index.html", "appicon32.png", "themes/**/*", "assets/**/*", "registerSW.js", "sw.js", "workbox-*.js", "manifest.webmanifest"]
     }
 }

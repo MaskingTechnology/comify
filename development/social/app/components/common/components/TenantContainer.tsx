@@ -17,7 +17,7 @@ export default function ({ children }: Props)
 
         const link = document.createElement('link');
         link.setAttribute('rel', 'stylesheet');
-        link.setAttribute('href', `/${tenant.id}.css`);
+        link.setAttribute('href', `/themes/${tenant.id}.css`);
 
         document.head.appendChild(link);
 
