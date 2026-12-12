@@ -2,7 +2,9 @@
     "url": "http://127.0.0.1:3000",
     "http": {
         "bodyLimit": 512000,
-        "proxied": false
+        "proxied": false,
+        "fileCacheControl": "public, max-age=86400",
+        "rpcCacheControl": "no-cache"
     },
     "proxy":
     {
