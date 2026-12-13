@@ -1,6 +1,7 @@
 {
-    "url": "http://127.0.0.1:2000",
     "http": {
+        "host": "127.0.0.1",
+        "port": 2000,
         "bodyLimit": 512000
     },
     "gateway":

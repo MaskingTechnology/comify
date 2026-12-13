@@ -1,5 +1,8 @@
 {
-    "url": "http://127.0.0.1:1000",
+    "http": {
+        "host": "127.0.0.1",
+        "port": 1000
+    },
     "repository":
     {
         "fallback": "index.html",

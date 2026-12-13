@@ -1,6 +1,7 @@
 {
-    "url": "http://127.0.0.1:3000",
     "http": {
+        "host": "127.0.0.1",
+        "port": 3000,
         "bodyLimit": 512000,
         "proxied": false,
         "fileCacheControl": "public, max-age=86400",
