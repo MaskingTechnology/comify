@@ -27,6 +27,7 @@
     ],
     "standalone":
     {
+        "trustKey": "${JITAR_TRUST_KEY}",
         "segments": [
             "common.bff",
             "common.errors",
